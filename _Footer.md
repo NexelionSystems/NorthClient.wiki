@@ -2,6 +2,6 @@
 <script>
 (function(){
 	let cpr = document.getElementById("copyright");
-	cpr.innerHTML = "&copy; 2022 - "+new Date().getFullYear()+" NorthDevelopment.ga, NorthCliend.de - All Rights Reserved.";
+	cpr.innerHTML = "&copy; 2023 - "+new Date().getFullYear()+" NorthDevelopment.ga, NorthCliend.de - All Rights Reserved.";
 })();
 </script>
